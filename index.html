@@ -133,8 +133,8 @@
       </audio>
     </div>
 
-    <a class="button" href="https://spencerw.myanovite.com/go1" target="_blank" rel="noopener noreferrer">
-      Learn More &amp; Apply
+    <a class="button" id="joinButton" href="https://spencerw.myanovite.com/go1" target="_blank" rel="noopener noreferrer">
+      Learn More &amp; Join
     </a>
 
     <footer>
@@ -146,6 +146,14 @@
       </p>
     </footer>
   </main>
+
+  <script>
+  const params = new URLSearchParams(window.location.search);
+  const joinUrl = params.get('join');
+  if (joinUrl) {
+    document.getElementById('joinButton').href = joinUrl;
+  }
+</script>
 
 </body>
 </html>
